@@ -9,6 +9,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Maintenance
 - Fixed the two moderate advisories carried over from 0.4.1 via `npm audit fix`: `hono` (bumped transitively 4.13.13 → 4.13.23) and `@hono/node-server` (2.1.4 → 2.1.11), resolving GHSA-qv5m-9pm6-hqp3, GHSA-jpvv-r467-5p4w, GHSA-4m76-xfj5-7975, GHSA-h7mg-cq63-vhpq, GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v. `npm audit` is now clean (0 vulnerabilities).
 - Absorbed Dependabot PRs #22 (`hono` 4.13.13 → 4.13.21), #23 (`@hono/node-server` 2.1.4 → 2.1.11), and #24 (`@types/node` 26.6.6 → 26.6.11, `vitest` 5.1.1 → 5.1.2) via the fixes above; all three PRs will auto-close.
+- Fixed a critical and a high transitive advisory via `npm audit fix`: `cross-spawn` (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `ws` (GHSA-37g9-w4hg-h9qr, memory exhaustion DoS via unbounded pong responses), both pulled in transitively via `@kubernetes/client-node`. `npm audit` is clean (0 vulnerabilities). No patch/minor bumps were available (`npm outdated` empty); no open Dependabot PRs; GitHub Actions pins already current.
 
 ## [0.4.1] - 2026-11-23
 
